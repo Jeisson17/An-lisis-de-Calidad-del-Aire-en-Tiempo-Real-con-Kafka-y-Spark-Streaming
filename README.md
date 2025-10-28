@@ -1,4 +1,4 @@
-# An-lisis-de-Calidad-del-Aire-en-Tiempo-Real-con-Kafka-y-Spark-Streaming
+# Analisis de Calidad del Aire en Tiempo Real con Kafka y Spark Streaming
 Implementa un análisis de datos en tiempo real, la calidad del aire utilizando Kafka como sistema de mensajería distribuido y Spark como motor de procesamiento Problema: Monitoreo de calidad del aire es crucial para la salud y el medio ambiente. Solución: Una arquitectura basada en la robustez de Kafka para la ingesta y persistencia de datos.
 
 Componentes Clave:
